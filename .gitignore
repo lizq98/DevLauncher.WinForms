@@ -1,0 +1,8 @@
+.build/
+.vs/
+bin/
+obj/
+dist/
+logs/
+config.winforms.json
+*.csproj.user
